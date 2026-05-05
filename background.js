@@ -1,0 +1,1 @@
+console.log("Focus Companion running...");
